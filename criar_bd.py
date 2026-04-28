@@ -1,4 +1,3 @@
-# Sistema de Gerenciamento de produtos em estoque de uma loja de eletrônicos
 import mysql.connector
 #criando conexão entre o Pycharm e Xampp
 conexao = mysql.connector.connect(
